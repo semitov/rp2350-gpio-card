@@ -43,7 +43,7 @@ Expansion Card circuit based on RP2350 for Framework mainboards providing GPIO t
 | B     | Boot   |           |            |            |       |
 
 ## License
-Designed by: [Tan Siret Akıncı](https://github.com/tansiret).
+Designed by: [Tan Siret Akıncı](https://github.com/tansiret). Contributors: [jerrymk](https://github.com/jrymk)
 Schematics and footprint are licensed with [CC BY 4.0](LICENSE).
 Politecnico di Torino name used in this project is © 2025 Politecnico di Torino. The project is sponsored by © 2025 [DeepComputing](https://deepcomputing.io/) and © 2025 [NextPCB](https://www.nextpcb.com/).
 The project has been certified by [OSHWA](https://oshwa.org/) as Open Source Hardware (UID: [IT000024](https://certification.oshwa.org/it000024.html)).
